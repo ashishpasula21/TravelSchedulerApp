@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Travel Scheduler App</string>
+    <string name="main_screen_title">Travel Reminder App</string>
+    <string name="add_reminder_button">Add Reminder</string>
+    <string name="view_reminders_button">View All Reminders</string>
+    <string name="add_reminder_title">Add New Reminder</string>
+    <string name="enter_reminder">Enter Reminder</string>
+    <string name="enter_location">Enter Location</string>
+    <string name="save_reminder_button">Save Reminder</string>
+    <string name="task_list_title">Saved Reminders</string>
+    <string name="no_saved_reminders">No saved reminders.</string>
+    <string name="back_button">Back to Main Screen</string>
+    <string name="reminder_text">Reminder: %1$s</string>
+    <string name="location_text">Location: %1$s</string>
+    <string name="location_required">Location permission is required to display the map.</string>
+</resources>
